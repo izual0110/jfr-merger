@@ -1,6 +1,6 @@
 FROM quay.io/fedora/fedora-minimal:45
 
-ARG CLOJURE_VERSION=1.12.7.1681
+ARG CLOJURE_VERSION=1.12.8.1686
 
 RUN dnf install -y \
       curl \
