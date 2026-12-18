@@ -2,7 +2,7 @@
 
  :deps {org.clojure/clojure {:mvn/version "1.12.8"}
         aleph/aleph {:mvn/version "0.9.13"}
-        compojure/compojure {:mvn/version "1.7.2"}
+        compojure/compojure {:mvn/version "1.8.0"}
         tools.profiler/jfr-converter {:mvn/version "4.6"}
         org.rocksdb/rocksdbjni$linux64 {:mvn/version "11.14.0"}
         org.rocksdb/rocksdbjni$osx {:mvn/version "11.14.0"}
